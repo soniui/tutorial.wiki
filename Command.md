@@ -1,4 +1,7 @@
 # Git command
+* git --version - check git version
+* git status - tell the status 
+* git init - initialise local git repo
 
 
 # Git bash command
