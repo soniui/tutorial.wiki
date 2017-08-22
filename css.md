@@ -1,6 +1,6 @@
 # selector 
 #### Universal Selector
  
- * \\\ * {
- } \\\
+ ``` * {
+ } ```
 
