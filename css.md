@@ -15,6 +15,7 @@ p {
 }
 ```
 #### Class Selectors
+```
 .blue {
 }
 p.blue {
