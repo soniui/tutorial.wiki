@@ -13,8 +13,8 @@ p {
 ```
 #error {
 }
-#### Class Selectors
 ```
+#### Class Selectors
 .blue {
 }
 ```
