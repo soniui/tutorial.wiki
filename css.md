@@ -1,1 +1,4 @@
-# selector
+# selector 
+## Universal Selector
+ ,,* {
+ }
