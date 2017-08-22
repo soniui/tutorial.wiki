@@ -1,4 +1,6 @@
 # selector 
 #### Universal Selector
- '''* {
- }'''
+ '''
+* {
+ }
+'''
