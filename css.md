@@ -60,7 +60,7 @@ h1, h2, h3 {
 #### Background Position
 #### The Background Shorthand Property
 ```
-body {
+* body {
     background-color: #f0e68c;
     background-image: url("smiley.png");
     background-repeat: no-repeat;
