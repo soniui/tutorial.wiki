@@ -1,7 +1,7 @@
 # selector 
 #### Universal Selector
  ```
- * {
+  {
    } 
 ```
 #### Element Type Selector
@@ -53,6 +53,7 @@ h1, h2, h3 {
 ```
 
 # background
+
 #### Background Color
 #### Background Image
 #### Background Repeat
