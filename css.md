@@ -53,12 +53,12 @@ h1, h2, h3 {
 ```
 
 # background
-#### Background Color
-#### Background Image
-#### Background Repeat
-#### Background Attachment 
-#### Background Position
-#### The Background Shorthand Property
+### Background Color
+### Background Image
+### Background Repeat
+### Background Attachment 
+### Background Position
+### The Background Shorthand Property
 ```
 * body {
     background-color: #f0e68c;
