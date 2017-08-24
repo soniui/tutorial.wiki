@@ -59,6 +59,7 @@ h1, h2, h3 {
 #### Background Attachment 
 #### Background Position
 #### The Background Shorthand Property
+
 ```
 * body {
     background-color: #f0e68c;
