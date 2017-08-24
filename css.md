@@ -1,7 +1,7 @@
 # selector 
 #### Universal Selector
  ```
-  {
+  *{
    } 
 ```
 #### Element Type Selector
