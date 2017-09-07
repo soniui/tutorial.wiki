@@ -155,6 +155,9 @@ ul {
 ul li {
     list-style-image: url("arrow.png");
 }
+ul.in li {
+    list-style-position: inside;
+}
 ```
 ```
 ul {
