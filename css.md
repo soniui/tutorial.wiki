@@ -84,3 +84,17 @@ h1, h2, h3 {
 #### Font Size
 #### Font Weight
 #### Font Variant
+
+```
+p {
+    font-family: "Times New Roman", Times, serif;
+}
+p.two {
+    font-style: italic;
+}
+p {
+    font-weight: bold;
+}
+p {
+    font-variant: small-caps;
+}
