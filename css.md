@@ -176,3 +176,24 @@ ul li {
 #### Controlling Table Layout
 #### Handling Empty Cells
 #### Controlling the Position of Table Caption
+
+```
+table, th, td {
+    border: 1px solid black;
+}
+table {
+    border-collapse: collapse;
+}
+table {
+    width: 300px;
+    table-layout: fixed;
+}
+table {
+    border-collapse: separate;
+    empty-cells: hide;
+}
+caption {
+    caption-side: bottom;
+}
+ 
+```
