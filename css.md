@@ -78,3 +78,9 @@ h1, h2, h3 {
     background-position: 250px 25px;
  }
 ```
+# Font
+#### Font Family
+#### Font Style
+#### Font Size
+#### Font Weight
+#### Font Variant
