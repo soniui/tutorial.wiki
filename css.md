@@ -138,3 +138,32 @@ p {
 #### a:visited
 #### a:hover 
 #### a:active 
+
+# Lists
+### Unordered lists
+### Ordered lists
+### Definition list 
+#### List Style Type
+#### Changing the Position of List Markers
+#### Using Images as List Markers
+#### Cross Browser Solution for Image Marker
+
+```
+ul {
+    list-style-type: square;
+}
+ul li {
+    list-style-image: url("arrow.png");
+}
+```
+```
+ul {
+    list-style-type: none;
+}
+ul li {
+    background-image: url("arrow.png");
+    background-position: 0px 5px;    /* X-pos Y-pos (from top-left) */
+    background-repeat: no-repeat;
+    padding-left: 20px;
+}
+```
