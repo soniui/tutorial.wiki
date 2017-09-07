@@ -170,3 +170,9 @@ ul li {
     padding-left: 20px;
 }
 ```
+# Tables
+#### Adding Borders to Tables
+#### Collapsing Table Borders
+#### Controlling Table Layout
+#### Handling Empty Cells
+#### Controlling the Position of Table Caption
