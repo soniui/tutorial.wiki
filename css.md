@@ -100,3 +100,35 @@ p {
 }
 
 ```
+# Text 
+#### Text Color
+#### Text Alignment
+#### Text Decoration
+#### Text Transformation
+#### Text Indentation
+#### Word Spacing
+#### Letter Spacing
+#### Line Height
+
+```
+h1 {
+    color: #ff0000;
+p {
+    text-align: justify / center;
+}
+h2 {
+    text-decoration: line-through /underline / none;
+}
+p.cap {
+    text-transform: capitalize;
+}
+p.one {
+    word-spacing: 20px;
+}
+h1 {
+    letter-spacing: -3px;
+}
+p {
+    line-height: 1.2;
+}
+ 
