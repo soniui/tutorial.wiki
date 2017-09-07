@@ -1,6 +1,8 @@
 # CSS Box Model
+
 ```
-Total Width	width + padding-left + padding-right + border-left + border-right + margin-left + margin-right
-Total Height	height + padding-top + padding-bottom + border-top + border-bottom + margin-top + margin-bottom
+margin, padding, and border.
+Total Width = width + padding-left + padding-right + border-left + border-right + margin-left + margin-right
+Total Height =	height + padding-top + padding-bottom + border-top + border-bottom + margin-top + margin-bottom
 
 ```
