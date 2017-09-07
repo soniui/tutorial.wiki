@@ -132,3 +132,9 @@ p {
     line-height: 1.2;
 }
  
+```
+# Links
+#### a:link 
+#### a:visited
+#### a:hover 
+#### a:active 
