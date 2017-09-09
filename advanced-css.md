@@ -21,3 +21,17 @@ p {
     margin: 25px 50px 75px 100px;
 }
 ```
+# Padding
+#### Paddings for Individual Sides
+```
+p {
+    padding-top: 20px;
+    padding-left: 50px;
+}
+```
+#### padding Shorthand Property
+```
+p {
+    padding: 10px 15px 20px 25px;
+}
+```
