@@ -35,3 +35,28 @@ p {
     padding: 10px 15px 20px 25px;
 }
 ```
+# Border
+####  border-width Property
+```
+p {
+    border-width: medium 10px thick 15px;
+}
+```
+#### border-style Property
+```
+p {
+    border-style: dotted;
+}
+```
+#### border-color Property
+```
+p {
+    border-color: #ff0000;
+}
+```
+#### border Shorthand Property
+```
+p {
+    border: 5px solid #ff4500;
+}
+```
